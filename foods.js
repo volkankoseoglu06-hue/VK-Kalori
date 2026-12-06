@@ -698,4 +698,9 @@ const foods = [
 {name:"Kıymalı patates patlıcan oturtma (100 g, zeytinyağlı)",kcal:160,protein:7,unit:"100 g"},
 {name:"Kıymalı patates patlıcan oturtma (1 porsiyon - 250 g)",kcal:400,protein:18,unit:"porsiyon"},
 {name:"Activia Sade Laktozsuz Probiyotik Yoğurt (1 kase - 100 g)",kcal:63,protein:3.7,unit:"kase"},
+
+/* VOLKAN - YENİ EKLENENLER */
+{name:"Karaköy böreği (100 g, tahmini)",kcal:330,protein:11,unit:"100 g"},
+{name:"Etli nohut (1 porsiyon - 250 g, tahmini)",kcal:400,protein:20,unit:"porsiyon"},
+{name:"Kızarmış hamsi (100 g, unlu, tahmini)",kcal:220,protein:23,unit:"100 g"},
 ];
