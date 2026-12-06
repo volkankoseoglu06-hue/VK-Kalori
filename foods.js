@@ -703,4 +703,5 @@ const foods = [
 {name:"Karaköy böreği (100 g, tahmini)",kcal:330,protein:11,unit:"100 g"},
 {name:"Etli nohut (1 porsiyon - 250 g, tahmini)",kcal:400,protein:20,unit:"porsiyon"},
 {name:"Kızarmış hamsi (100 g, unlu, tahmini)",kcal:220,protein:23,unit:"100 g"},
+{name:"Kızarmış hamsi (1 adet, küçük boy, unlu, tahmini)",kcal:22,protein:2.3,unit:"adet"},
 ];
