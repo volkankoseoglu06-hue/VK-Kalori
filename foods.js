@@ -704,4 +704,8 @@ const foods = [
 {name:"Etli nohut (1 porsiyon - 250 g, tahmini)",kcal:400,protein:20,unit:"porsiyon"},
 {name:"Kızarmış hamsi (100 g, unlu, tahmini)",kcal:220,protein:23,unit:"100 g"},
 {name:"Kızarmış hamsi (1 adet, küçük boy, unlu, tahmini)",kcal:22,protein:2.3,unit:"adet"},
+
+{name:"Anne kurabiyesi (1 adet, tarifteki boyutta, tahmini)",kcal:185,protein:3,unit:"adet"},
+
+{name:"Kestane (1 adet, orta boy, pişmiş)",kcal:50,protein:1.1,unit:"adet"},
 ];
