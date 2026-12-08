@@ -708,4 +708,6 @@ const foods = [
 {name:"Anne kurabiyesi (1 adet, tarifteki boyutta, tahmini)",kcal:185,protein:3,unit:"adet"},
 
 {name:"Kestane (1 adet, orta boy, pişmiş)",kcal:50,protein:1.1,unit:"adet"},
+
+{name:"Mozaik kurabiye (1 adet, 5 cm çap, tarifteki malzemelerle, tahmini)",kcal:140,protein:2,unit:"adet"},
 ];
