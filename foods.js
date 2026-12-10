@@ -710,4 +710,10 @@ const foods = [
 {name:"Kestane (1 adet, orta boy, pişmiş)",kcal:50,protein:1.1,unit:"adet"},
 
 {name:"Mozaik kurabiye (1 adet, 5 cm çap, tarifteki malzemelerle, tahmini)",kcal:140,protein:2,unit:"adet"},
+
+/* TİFTİK TAVUK VE KANDİL SİMİDİ — değerler yaklaşık porsiyon değerleridir. */
+{name:"Tiftik tavuk (100 g, derisiz, sade pişmiş)",kcal:170,protein:30,unit:"100 g"},
+{name:"Tiftik tavuk (1 porsiyon - 150 g, derisiz, sade pişmiş)",kcal:255,protein:45,unit:"porsiyon"},
+{name:"Kandil simidi (susamsız, 1 adet - yaklaşık 30 g)",kcal:130,protein:3,unit:"adet"},
+{name:"Kandil simidi (susamlı, 1 adet - yaklaşık 30 g)",kcal:145,protein:3.5,unit:"adet"},
 ];
