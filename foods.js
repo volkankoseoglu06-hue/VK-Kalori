@@ -732,4 +732,13 @@ const foods = [
 {name:"Karışık pide (1 adet orta boy - 250 g, tahmini)",kcal:750,protein:35,unit:"adet"},
 {name:"Yumurtalı kıymalı pide (100 g, tahmini)",kcal:285,protein:13,unit:"100 g"},
 {name:"Yumurtalı kıymalı pide (1 adet orta boy - 250 g, tahmini)",kcal:713,protein:32.5,unit:"adet"},
+
+/* ÇORBA VE KURU DOLMALAR — ev yapımı tarif ve yağ miktarına göre yaklaşık değerler. */
+{name:"Hazır domates çorbası (1 kase - yaklaşık 250 ml, hazırlanmış)",kcal:110,protein:2.5,unit:"kase"},
+{name:"Hazır domates çorbası (100 ml, hazırlanmış)",kcal:44,protein:1,unit:"100 ml"},
+{name:"Kuru biber dolması (pirinçli, 1 adet orta boy, tahmini)",kcal:75,protein:1.8,unit:"adet"},
+{name:"Kuru biber dolması (pirinçli, 100 g, tahmini)",kcal:175,protein:3.5,unit:"100 g"},
+{name:"Kuru patlıcan dolması (pirinçli, 1 adet orta boy, tahmini)",kcal:80,protein:2,unit:"adet"},
+{name:"Kuru patlıcan dolması (pirinçli, 100 g, tahmini)",kcal:180,protein:4,unit:"100 g"},
+
 ];
