@@ -716,4 +716,20 @@ const foods = [
 {name:"Tiftik tavuk (1 porsiyon - 150 g, derisiz, sade pişmiş)",kcal:255,protein:45,unit:"porsiyon"},
 {name:"Kandil simidi (susamsız, 1 adet - yaklaşık 30 g)",kcal:130,protein:3,unit:"adet"},
 {name:"Kandil simidi (susamlı, 1 adet - yaklaşık 30 g)",kcal:145,protein:3.5,unit:"adet"},
+
+/* PİDE ÇEŞİTLERİ — 100 g ve orta boy yaklaşık 250 g tam pide değerleri; hamur, iç harç ve yağ miktarına göre değişir. */
+{name:"Kıymalı pide (100 g, tahmini)",kcal:270,protein:12,unit:"100 g"},
+{name:"Kıymalı pide (1 adet orta boy - 250 g, tahmini)",kcal:675,protein:30,unit:"adet"},
+{name:"Kaşarlı pide (100 g, tahmini)",kcal:300,protein:13,unit:"100 g"},
+{name:"Kaşarlı pide (1 adet orta boy - 250 g, tahmini)",kcal:750,protein:32.5,unit:"adet"},
+{name:"Kuşbaşılı pide (100 g, tahmini)",kcal:250,protein:13,unit:"100 g"},
+{name:"Kuşbaşılı pide (1 adet orta boy - 250 g, tahmini)",kcal:625,protein:32.5,unit:"adet"},
+{name:"Peynirli pide (100 g, tahmini)",kcal:280,protein:12,unit:"100 g"},
+{name:"Peynirli pide (1 adet orta boy - 250 g, tahmini)",kcal:700,protein:30,unit:"adet"},
+{name:"Sucuklu kaşarlı pide (100 g, tahmini)",kcal:320,protein:15,unit:"100 g"},
+{name:"Sucuklu kaşarlı pide (1 adet orta boy - 250 g, tahmini)",kcal:800,protein:37.5,unit:"adet"},
+{name:"Karışık pide (100 g, tahmini)",kcal:300,protein:14,unit:"100 g"},
+{name:"Karışık pide (1 adet orta boy - 250 g, tahmini)",kcal:750,protein:35,unit:"adet"},
+{name:"Yumurtalı kıymalı pide (100 g, tahmini)",kcal:285,protein:13,unit:"100 g"},
+{name:"Yumurtalı kıymalı pide (1 adet orta boy - 250 g, tahmini)",kcal:713,protein:32.5,unit:"adet"},
 ];
