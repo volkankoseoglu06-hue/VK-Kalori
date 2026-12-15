@@ -741,4 +741,8 @@ const foods = [
 {name:"Kuru patlıcan dolması (pirinçli, 1 adet orta boy, tahmini)",kcal:80,protein:2,unit:"adet"},
 {name:"Kuru patlıcan dolması (pirinçli, 100 g, tahmini)",kcal:180,protein:4,unit:"100 g"},
 
+/* LEZITA PİLİÇ ACILI KEBAP VE TAVUK TOPU — adet değerleri yaklaşık 25 g/adet varsayımıyla. */
+{name:"Lezita Piliç Acılı Kebap (1 adet - yaklaşık 25 g)",kcal:54,protein:3.2,unit:"adet"},
+{name:"Tavuk topu (1 adet - yaklaşık 25 g, tahmini)",kcal:50,protein:3,unit:"adet"},
+
 ];
