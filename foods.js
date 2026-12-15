@@ -744,5 +744,6 @@ const foods = [
 /* LEZITA PİLİÇ ACILI KEBAP VE TAVUK TOPU — adet değerleri yaklaşık 25 g/adet varsayımıyla. */
 {name:"Lezita Piliç Acılı Kebap (1 adet - yaklaşık 25 g)",kcal:54,protein:3.2,unit:"adet"},
 {name:"Banvit Tavuk Topları (1 adet - yaklaşık 7,5 g)",kcal:19,protein:0.8,unit:"adet"},
-
+/* ET SOTE — pişmiş 100 g için ortalama veri; etin yağ ve pişirme yağına göre değişir. */
+{name:"Et sote (100 g, pişmiş, tahmini)",kcal:180,protein:19,unit:"100 g"},
 ];
