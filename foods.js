@@ -1,4 +1,7 @@
 const foods = [
+{name:"Yeşil mercimek çorbası (1 kase - 250 ml, ev yapımı, tahmini)",kcal:180,protein:10,unit:"kase"},
+{name:"Yeşil mercimek çorbası (1 kase - 250 ml, kemik iliği suyu ile, tahmini)",kcal:205,protein:11,unit:"kase"},
+
 {name:"Garnitürlü sulu köfte (1 porsiyon - 9 küçük köfte, bezelye, havuç, patates; yaklaşık 250 g, tahmini)",kcal:363,protein:20,unit:"porsiyon"},
 
 
