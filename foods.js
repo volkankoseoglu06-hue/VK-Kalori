@@ -873,4 +873,7 @@ const foods = [
 {name:"Banvit Tavuk Topları (1 adet - yaklaşık 7,5 g)",kcal:19,protein:0.8,unit:"adet"},
 /* ET SOTE — pişmiş 100 g için ortalama veri; etin yağ ve pişirme yağına göre değişir. */
 {name:"Et sote (100 g, pişmiş, tahmini)",kcal:180,protein:19,unit:"100 g"},
+/* Ev yapımı lavaş pizza: malzeme miktarına göre değişen tahmini değer. */
+{name:"Ev yapımı lavaş pizza (1 bütün, karışık, tahmini)",kcal:650,protein:28,unit:"adet"},
+{name:"Ev yapımı lavaş pizza (yarım, karışık, tahmini)",kcal:325,protein:14,unit:"yarım"},
 ];
