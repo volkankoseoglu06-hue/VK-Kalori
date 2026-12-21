@@ -1,4 +1,6 @@
 const foods = [
+{name:"Garnitürlü sulu köfte (1 porsiyon - 9 küçük köfte, bezelye, havuç, patates; yaklaşık 250 g, tahmini)",kcal:363,protein:20,unit:"porsiyon"},
+
 
 /* KAHVALTILIKLAR */
 {name:"Adana şiş (1 adet - fotoğraftaki boyut, yağlı; yaklaşık 125 g çiğ)",kcal:325,protein:20,unit:"adet"},
