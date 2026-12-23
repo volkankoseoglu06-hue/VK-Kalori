@@ -23,7 +23,9 @@ const foods = [
 {name:"Yarım yağlı süt (1 bardak - 200 ml)",kcal:94,protein:7,unit:"bardak"},
 {name:"Laktozsuz süt (1 bardak - 200 ml)",kcal:92,protein:6,unit:"bardak"},
   
-{name:"Beyaz peynir (1 kibrit kutusu - 30 g)",kcal:80,protein:4,unit:"30 g"},
+{name:"Beyaz peynir (1 kibrit kutusu - 30 g)",kcal:80,protein:5,unit:"30 g"},
+{name:"Muratbey Sürmeli beyaz peynir (1 kibrit kutusu - 30 g)",kcal:57,protein:2.9,unit:"30 g"},
+{name:"Muratbey Sürmeli beyaz peynir (100 g)",kcal:191,protein:9.5,unit:"100 g"},
 {name:"Üçgen peynir (1 adet - yaklaşık 17 g)",kcal:45,protein:2.2,unit:"adet"},
 {name:"Kaşar peyniri (1 dilim - 20 g)",kcal:81,protein:5,unit:"dilim"},
 {name:"Lor peyniri (1 yemek kaşığı - 30 g)",kcal:30,protein:5,unit:"kaşık"},
@@ -383,8 +385,8 @@ const foods = [
 {name:"Dana kaburga füme (1 dilim - 10 g)",kcal:18,protein:3,unit:"dilim"},
 {name:"Dana kaburga füme (1 paket - 70 g)",kcal:123,protein:20,unit:"paket"},
 
-{name:"Beyaz peynir (1 dilim - 30 g)",kcal:80,protein:4,unit:"dilim"},
-{name:"Lor peyniri (1 dilim - 30 g)",kcal:30,protein:5,unit:"dilim"},
+{name:"Beyaz peynir (1 dilim - 30 g)",kcal:80,protein:5,unit:"dilim"},
+{name:"Lor peyniri (1 porsiyon - 30 g)",kcal:30,protein:5,unit:"30 g"},
 
 {name:"Sucuk (1 dilim - 5 g)",kcal:23,protein:1,unit:"dilim"},
 {name:"Pastırma (1 dilim - 4 g)",kcal:10,protein:1.2,unit:"dilim"},
