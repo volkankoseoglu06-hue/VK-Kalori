@@ -24,8 +24,8 @@ const foods = [
 {name:"Laktozsuz süt (1 bardak - 200 ml)",kcal:92,protein:6,unit:"bardak"},
   
 {name:"Beyaz peynir (1 kibrit kutusu - 30 g)",kcal:80,protein:5,unit:"30 g"},
-{name:"Muratbey Sürmeli beyaz peynir (1 kibrit kutusu - 30 g)",kcal:57,protein:2.9,unit:"30 g"},
-{name:"Muratbey Sürmeli beyaz peynir (100 g)",kcal:191,protein:9.5,unit:"100 g"},
+{name:"Sürmeli beyaz peynir (1 kibrit kutusu - 30 g)",kcal:70,protein:4,unit:"30 g"},
+{name:"Sürmeli beyaz peynir (100 g)",kcal:230,protein:13.2,unit:"100 g"},
 {name:"Üçgen peynir (1 adet - yaklaşık 17 g)",kcal:45,protein:2.2,unit:"adet"},
 {name:"Kaşar peyniri (1 dilim - 20 g)",kcal:81,protein:5,unit:"dilim"},
 {name:"Lor peyniri (1 yemek kaşığı - 30 g)",kcal:30,protein:5,unit:"kaşık"},
